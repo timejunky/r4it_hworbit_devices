@@ -1,5 +1,5 @@
 {
-  "schema": "r4it.laser_lib_gadgets.v1",
+  "schema": "r4it.laser_lib_gadgets.v2",
   "gadgets": [
     {
       "identifier": "atomstack_m4",
@@ -30,9 +30,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 70.0,
+        "y": 70.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "atomstack_s_series",
@@ -61,7 +92,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "atomstack_s_series::40-w-diode",
@@ -77,7 +127,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "atomstack_s_series::2-w-ir",
@@ -93,9 +162,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 400.0,
+        "y": 400.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "cloudray_qs_fiber",
@@ -125,7 +223,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "cloudray_qs_fiber::50-w-fiber",
@@ -142,7 +260,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 50.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "cloudray_qs_fiber::30-w-mopa",
@@ -160,7 +298,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "cloudray_qs_fiber::60-w-mopa",
@@ -178,9 +337,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 200.0,
+        "y": 200.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "epilog_fusion",
@@ -209,7 +399,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "epilog_fusion::80-w-co2",
@@ -225,7 +434,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 80.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "epilog_fusion::120-w-co2",
@@ -241,9 +469,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 120.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 610.0,
+        "y": 305.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "generic_fiber_galvo",
@@ -273,7 +530,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_fiber_galvo::30-w-fiber",
@@ -290,7 +567,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_fiber_galvo::50-w-fiber",
@@ -307,9 +604,39 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 50.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 150.0,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "generic_green_galvo",
@@ -339,7 +666,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "green_532",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 532.0,
+            "spot_size_mm": 0.02,
+            "haz_factor": 0.35,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_green_galvo::5-w-green",
@@ -356,9 +703,39 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "green_532",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 532.0,
+            "spot_size_mm": 0.02,
+            "haz_factor": 0.35,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 110.0,
+        "y": 110.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "generic_mopa_fiber",
@@ -389,7 +766,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_mopa_fiber::30-w-mopa",
@@ -407,7 +805,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_mopa_fiber::60-w-mopa",
@@ -425,9 +844,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 150.0,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "generic_uv_galvo",
@@ -458,7 +908,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_uv_galvo::3-w-uv",
@@ -476,7 +947,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 3.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "generic_uv_galvo::2-w-uv",
@@ -494,9 +986,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 110.0,
+        "y": 110.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "glowforge_series",
@@ -525,9 +1048,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 45.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 495.0,
+        "y": 279.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "laserpecker_lp4",
@@ -556,7 +1108,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "laserpecker_lp4::2-w-ir",
@@ -572,9 +1143,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 160.0,
+        "y": 120.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "laserpecker_lp5",
@@ -604,7 +1204,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "laserpecker_lp5::20-w-diode",
@@ -620,9 +1240,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 120.0,
+        "y": 160.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_ezcad2_fiber",
@@ -652,9 +1301,39 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 150.0,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_galvo_co2",
@@ -683,9 +1362,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 150.0,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_galvo_uv",
@@ -716,9 +1424,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 110.0,
+        "y": 110.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_gcode_co2",
@@ -747,9 +1486,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 600.0,
+        "y": 400.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_gcode_diode",
@@ -778,9 +1546,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 400.0,
+        "y": 400.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_lmc_fiber",
@@ -810,9 +1607,39 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 50.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 150.0,
+        "y": 150.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_ruida",
@@ -841,9 +1668,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 80.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 700.0,
+        "y": 500.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "lightburn_trocen",
@@ -872,9 +1728,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 100.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 700.0,
+        "y": 500.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "longer_ray5_b1",
@@ -903,7 +1788,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "longer_ray5_b1::10-w-diode",
@@ -919,9 +1823,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 400.0,
+        "y": 400.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "monport_fiber_mopa",
@@ -952,7 +1885,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "monport_fiber_mopa::60-w-mopa",
@@ -970,7 +1924,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "monport_fiber_mopa::20-w-fiber",
@@ -987,9 +1962,39 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 175.0,
+        "y": 175.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "omtech_mopa",
@@ -1020,7 +2025,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "omtech_mopa::30-w-mopa",
@@ -1038,7 +2064,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "omtech_mopa::60-w-mopa",
@@ -1056,7 +2103,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "omtech_mopa::100-w-mopa",
@@ -1074,9 +2142,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 100.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 200.0,
+        "y": 200.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "ortur_lm3",
@@ -1105,7 +2204,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "ortur_lm3::10-w-diode",
@@ -1121,9 +2239,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 400.0,
+        "y": 400.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "snapmaker_a150",
@@ -1152,7 +2299,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a150::5-w-diode",
@@ -1168,7 +2334,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a150::1-6-w-diode",
@@ -1184,7 +2369,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 1.6,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a150::20-w-diode",
@@ -1200,7 +2404,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_a150::2-w-ir",
@@ -1216,9 +2448,99 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser",
+        "fdm",
+        "cnc"
+      ],
+      "is_combi": true,
+      "build_volume_mm": {
+        "x": 160.0,
+        "y": 160.0,
+        "z": 145.0
+      },
+      "toolheads": [
+        {
+          "module_id": "snapmaker_a150::fdm-single",
+          "name": "3D Print Single Extruder",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 160.0,
+              "y": 160.0,
+              "z": 145.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 275,
+            "max_bed_temp_c": 110,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 12.0,
+            "max_print_speed_mm_s": 120.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        },
+        {
+          "module_id": "snapmaker_a150::cnc-50w",
+          "name": "CNC Carving 50 W",
+          "main_mode": "cnc",
+          "sub_mode": "spindle_3axis",
+          "feedstock_forms": [
+            "sheet",
+            "block"
+          ],
+          "is_default": false,
+          "specification": {
+            "build_volume_mm": {
+              "x": 160.0,
+              "y": 160.0,
+              "z": 145.0
+            },
+            "power_watts": 50.0
+          }
+        }
+      ],
+      "options": {
+        "air_assist": true,
+        "rotary_axis": true,
+        "enclosure": false,
+        "auto_bed_leveling": true,
+        "dual_mode_switch": true,
+        "filament_runout_sensor": true
+      }
     },
     {
       "identifier": "snapmaker_a250",
@@ -1247,7 +2569,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_a250::10-w-diode",
@@ -1263,7 +2613,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a250::5-w-diode",
@@ -1279,7 +2648,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a250::1-6-w-diode",
@@ -1295,7 +2683,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 1.6,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a250::40-w-diode",
@@ -1311,7 +2718,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_a250::2-w-ir",
@@ -1327,9 +2762,130 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser",
+        "fdm",
+        "cnc"
+      ],
+      "is_combi": true,
+      "build_volume_mm": {
+        "x": 230.0,
+        "y": 250.0,
+        "z": 235.0
+      },
+      "toolheads": [
+        {
+          "module_id": "snapmaker_a250::fdm-single",
+          "name": "3D Print Single Extruder",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 230.0,
+              "y": 250.0,
+              "z": 235.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 275,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 12.0,
+            "max_print_speed_mm_s": 120.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        },
+        {
+          "module_id": "snapmaker_a250::fdm-dual",
+          "name": "Dual Extrusion 3D Print",
+          "main_mode": "fdm",
+          "sub_mode": "dual_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": false,
+          "specification": {
+            "build_volume_mm": {
+              "x": 230.0,
+              "y": 250.0,
+              "z": 235.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 18.0,
+            "max_print_speed_mm_s": 150.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        },
+        {
+          "module_id": "snapmaker_a250::cnc-50w",
+          "name": "CNC Carving 50 W",
+          "main_mode": "cnc",
+          "sub_mode": "spindle_3axis",
+          "feedstock_forms": [
+            "sheet",
+            "block"
+          ],
+          "is_default": false,
+          "specification": {
+            "build_volume_mm": {
+              "x": 230.0,
+              "y": 250.0,
+              "z": 235.0
+            },
+            "power_watts": 50.0
+          }
+        }
+      ],
+      "options": {
+        "air_assist": true,
+        "rotary_axis": true,
+        "enclosure": false,
+        "auto_bed_leveling": true,
+        "dual_mode_switch": true,
+        "filament_runout_sensor": true
+      }
     },
     {
       "identifier": "snapmaker_a350t",
@@ -1358,7 +2914,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_a350t::20-w-diode",
@@ -1374,7 +2958,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_a350t::10-w-diode",
@@ -1390,7 +3002,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a350t::5-w-diode",
@@ -1406,7 +3037,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a350t::1-6-w-diode",
@@ -1422,7 +3072,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 1.6,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a350t::2-w-uv",
@@ -1440,7 +3109,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_a350t::2-w-ir",
@@ -1456,9 +3146,130 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser",
+        "fdm",
+        "cnc"
+      ],
+      "is_combi": true,
+      "build_volume_mm": {
+        "x": 320.0,
+        "y": 350.0,
+        "z": 330.0
+      },
+      "toolheads": [
+        {
+          "module_id": "snapmaker_a350t::fdm-single",
+          "name": "3D Print Single Extruder",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 320.0,
+              "y": 350.0,
+              "z": 330.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 275,
+            "max_bed_temp_c": 80,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 12.0,
+            "max_print_speed_mm_s": 120.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        },
+        {
+          "module_id": "snapmaker_a350t::fdm-dual",
+          "name": "Dual Extrusion 3D Print",
+          "main_mode": "fdm",
+          "sub_mode": "dual_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": false,
+          "specification": {
+            "build_volume_mm": {
+              "x": 320.0,
+              "y": 350.0,
+              "z": 330.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 80,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 18.0,
+            "max_print_speed_mm_s": 150.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        },
+        {
+          "module_id": "snapmaker_a350t::cnc-50w",
+          "name": "CNC Carving 50 W",
+          "main_mode": "cnc",
+          "sub_mode": "spindle_3axis",
+          "feedstock_forms": [
+            "sheet",
+            "block"
+          ],
+          "is_default": false,
+          "specification": {
+            "build_volume_mm": {
+              "x": 320.0,
+              "y": 350.0,
+              "z": 330.0
+            },
+            "power_watts": 50.0
+          }
+        }
+      ],
+      "options": {
+        "air_assist": true,
+        "rotary_axis": true,
+        "enclosure": true,
+        "auto_bed_leveling": true,
+        "dual_mode_switch": true,
+        "filament_runout_sensor": true
+      }
     },
     {
       "identifier": "snapmaker_artisan",
@@ -1487,7 +3298,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_artisan::10-w-diode",
@@ -1503,7 +3342,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "snapmaker_artisan::2-w-ir",
@@ -1519,9 +3377,99 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser",
+        "fdm",
+        "cnc"
+      ],
+      "is_combi": true,
+      "build_volume_mm": {
+        "x": 400.0,
+        "y": 400.0,
+        "z": 400.0
+      },
+      "toolheads": [
+        {
+          "module_id": "snapmaker_artisan::fdm-dual",
+          "name": "Dual Extrusion 3D Print",
+          "main_mode": "fdm",
+          "sub_mode": "dual_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 400.0,
+              "y": 400.0,
+              "z": 400.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 110,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 22.0,
+            "max_print_speed_mm_s": 200.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        },
+        {
+          "module_id": "snapmaker_artisan::cnc-200w",
+          "name": "CNC Carving 200 W",
+          "main_mode": "cnc",
+          "sub_mode": "spindle_3axis",
+          "feedstock_forms": [
+            "sheet",
+            "block"
+          ],
+          "is_default": false,
+          "specification": {
+            "build_volume_mm": {
+              "x": 400.0,
+              "y": 400.0,
+              "z": 400.0
+            },
+            "power_watts": 200.0
+          }
+        }
+      ],
+      "options": {
+        "air_assist": true,
+        "rotary_axis": true,
+        "enclosure": true,
+        "auto_bed_leveling": true,
+        "dual_mode_switch": true,
+        "filament_runout_sensor": true
+      }
     },
     {
       "identifier": "snapmaker_ray",
@@ -1550,7 +3498,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_ray::20-w-diode",
@@ -1566,7 +3542,35 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ],
+            "mode_gcode": {
+              "half_diode": "M2000 L23 P0",
+              "full_diode": "M2000 L23 P1"
+            },
+            "default_sub_mode": "half_diode"
+          }
         },
         {
           "module_id": "snapmaker_ray::2-w-ir",
@@ -1582,9 +3586,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 400.0,
+        "y": 600.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "snapmaker_uv_addon",
@@ -1615,9 +3648,40 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 320.0,
+        "y": 350.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "thunder_laser_bolt",
@@ -1647,9 +3711,39 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 50.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 300.0,
+        "y": 200.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "trotec_speedy",
@@ -1678,7 +3772,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "trotec_speedy::80-w-co2",
@@ -1694,7 +3807,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 80.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "trotec_speedy::120-w-co2",
@@ -1710,9 +3842,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 120.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 610.0,
+        "y": 305.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "xtool_d1",
@@ -1741,7 +3902,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_d1::10-w-diode",
@@ -1757,7 +3937,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_d1::5-w-diode",
@@ -1773,7 +3972,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 5.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_d1::2-w-ir",
@@ -1789,9 +4007,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 430.0,
+        "y": 390.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "xtool_f1",
@@ -1820,7 +4067,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_f1::2-w-ir",
@@ -1836,9 +4102,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 115.0,
+        "y": 115.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "xtool_f1_ultra",
@@ -1868,7 +4163,27 @@
             "speed",
             "freq",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "fiber_qswitch",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_f1_ultra::20-w-diode",
@@ -1884,9 +4199,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 220.0,
+        "y": 220.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "xtool_f2_ultra",
@@ -1917,7 +4261,28 @@
             "freq",
             "q_pulse",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "mopa_fiber",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 60.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_f2_ultra::40-w-diode",
@@ -1933,9 +4298,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 220.0,
+        "y": 220.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "xtool_p2",
@@ -1964,9 +4358,38 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 55.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         }
-      ]
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 600.0,
+        "y": 305.0,
+        "z": 0.0
+      },
+      "options": {}
     },
     {
       "identifier": "xtool_s1",
@@ -1995,7 +4418,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_s1::20-w-diode",
@@ -2011,7 +4453,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 20.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_s1::10-w-diode",
@@ -2027,7 +4488,26 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 10.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
         },
         {
           "module_id": "xtool_s1::2-w-ir",
@@ -2043,7 +4523,1605 @@
             "power",
             "speed",
             "interval"
-          ]
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
+        }
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 498.0,
+        "y": 319.0,
+        "z": 0.0
+      },
+      "options": {}
+    },
+    {
+      "identifier": "xtool_x1",
+      "name": "xTool X1",
+      "vendor": "xTool",
+      "controller": "GCode",
+      "notes": "Flagship modular laser platform with full accessory matrix (air assist, rotary, conveyor, riser, dual camera, 3D curved surface).",
+      "bed_width_mm": 600.0,
+      "bed_height_mm": 308.0,
+      "sources": [
+        "typeforge",
+        "lasermorph",
+        "lazylaserbrain"
+      ],
+      "main_modes": [
+        "laser"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 600.0,
+        "y": 308.0,
+        "z": 180.0
+      },
+      "options": {
+        "air_assist": "auto",
+        "rotary_axis": true,
+        "conveyor_feeder": true,
+        "riser_base": true,
+        "camera_positioning": "dual_camera",
+        "curved_surface_3d": true,
+        "inline_exhaust_purifier": true,
+        "fire_safety_kit": true,
+        "dual_mode_switch": true,
+        "enclosure": true
+      },
+      "modules": [
+        {
+          "module_id": "xtool_x1::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "Dual-mode diode head (full / half diode).",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "sub_modes": [
+            "half_diode",
+            "full_diode"
+          ],
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
+        },
+        {
+          "module_id": "xtool_x1::55-w-co2",
+          "name": "55 W CO2",
+          "laser_type": "CO2",
+          "wavelength_nm": 10600.0,
+          "power_watts": 55.0,
+          "notes": "CO2 module for clear acrylic, wood, and glass.",
+          "is_default": false,
+          "spot_size_mm": 0.15,
+          "haz_factor": 0.8,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ],
+          "main_mode": "laser",
+          "sub_mode": "co2_glass",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 55.0,
+            "wavelength_nm": 10600.0,
+            "spot_size_mm": 0.15,
+            "haz_factor": 0.8,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
+        },
+        {
+          "module_id": "xtool_x1::2-w-ir",
+          "name": "2 W IR",
+          "laser_type": "IR Diode",
+          "wavelength_nm": 1064.0,
+          "power_watts": 2.0,
+          "notes": "1064 nm IR module for metals and plastics.",
+          "is_default": false,
+          "spot_size_mm": 0.03,
+          "haz_factor": 0.5,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ],
+          "main_mode": "laser",
+          "sub_mode": "ir_diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 1064.0,
+            "spot_size_mm": 0.03,
+            "haz_factor": 0.5,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
+        },
+        {
+          "module_id": "xtool_x1::2-w-uv",
+          "name": "2 W UV",
+          "laser_type": "UV Galvo",
+          "wavelength_nm": 355.0,
+          "power_watts": 2.0,
+          "notes": "Cold UV engraving head for glass, acrylic, and polymers.",
+          "is_default": false,
+          "spot_size_mm": 0.015,
+          "haz_factor": 0.1,
+          "parameters": [
+            "power",
+            "speed",
+            "freq",
+            "q_pulse",
+            "interval"
+          ],
+          "main_mode": "laser",
+          "sub_mode": "uv_galvo",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner"
+          ],
+          "specification": {
+            "power_watts": 2.0,
+            "wavelength_nm": 355.0,
+            "spot_size_mm": 0.015,
+            "haz_factor": 0.1,
+            "parameters": [
+              "power",
+              "speed",
+              "freq",
+              "q_pulse",
+              "interval"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "bambu_h2d",
+      "name": "Bambu Lab H2D",
+      "vendor": "Bambu Lab",
+      "controller": "GCode",
+      "notes": "Combi dual-extruder FDM printer + optional 40 W diode laser module, AMS 2 Pro with active drying, 65 °C heated chamber.",
+      "bed_width_mm": 350.0,
+      "bed_height_mm": 320.0,
+      "sources": [
+        "unpaved",
+        "lasermorph"
+      ],
+      "main_modes": [
+        "fdm",
+        "laser"
+      ],
+      "is_combi": true,
+      "build_volume_mm": {
+        "x": 350.0,
+        "y": 320.0,
+        "z": 325.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 4,
+          "active_drying": true
+        },
+        "active_chamber_preheat": {
+          "max_temp_c": 65,
+          "preheat_minutes": 12
+        },
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": true,
+        "ai_spaghetti_detection": true,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true,
+        "air_assist": "auto",
+        "camera_positioning": "dual_camera",
+        "fire_safety_kit": true
+      },
+      "modules": [
+        {
+          "module_id": "bambu_h2d::40-w-diode",
+          "name": "40 W Diode",
+          "laser_type": "Diode",
+          "wavelength_nm": 450.0,
+          "power_watts": 40.0,
+          "notes": "Optional 40 W blue diode laser head.",
+          "is_default": true,
+          "spot_size_mm": 0.08,
+          "haz_factor": 1.0,
+          "parameters": [
+            "power",
+            "speed",
+            "interval"
+          ],
+          "main_mode": "laser",
+          "sub_mode": "diode",
+          "feedstock_forms": [
+            "sheet",
+            "marking_toner",
+            "marking_spray",
+            "powder_coat"
+          ],
+          "specification": {
+            "power_watts": 40.0,
+            "wavelength_nm": 450.0,
+            "spot_size_mm": 0.08,
+            "haz_factor": 1.0,
+            "parameters": [
+              "power",
+              "speed",
+              "interval"
+            ]
+          }
+        }
+      ],
+      "toolheads": [
+        {
+          "module_id": "bambu_h2d::fdm-dual",
+          "name": "Dual Extruder (AMS 2 Pro)",
+          "main_mode": "fdm",
+          "sub_mode": "dual_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 350.0,
+              "y": 320.0,
+              "z": 325.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 350,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 65,
+            "max_volumetric_flow_mm3_s": 40.0,
+            "max_print_speed_mm_s": 600.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "bambu_a1_mini",
+      "name": "Bambu Lab A1 Mini",
+      "vendor": "Bambu Lab",
+      "controller": "GCode",
+      "notes": "Compact open-frame FDM printer with AMS Lite.",
+      "bed_width_mm": 180.0,
+      "bed_height_mm": 180.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 180.0,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 4,
+          "active_drying": false
+        },
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "bambu_a1_mini::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 180.0,
+              "y": 180.0,
+              "z": 180.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 80,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "bambu_a1",
+      "name": "Bambu Lab A1",
+      "vendor": "Bambu Lab",
+      "controller": "GCode",
+      "notes": "Open-frame 256³ FDM printer with AMS Lite.",
+      "bed_width_mm": 256.0,
+      "bed_height_mm": 256.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 256.0,
+        "y": 256.0,
+        "z": 256.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 4,
+          "active_drying": false
+        },
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "bambu_a1::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 256.0,
+              "y": 256.0,
+              "z": 256.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "bambu_p1s",
+      "name": "Bambu Lab P1S",
+      "vendor": "Bambu Lab",
+      "controller": "GCode",
+      "notes": "Enclosed CoreXY FDM printer with AMS.",
+      "bed_width_mm": 256.0,
+      "bed_height_mm": 256.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 256.0,
+        "y": 256.0,
+        "z": 256.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 4,
+          "active_drying": false
+        },
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "bambu_p1s::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 256.0,
+              "y": 256.0,
+              "z": 256.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "bambu_x1c",
+      "name": "Bambu Lab X1 Carbon",
+      "vendor": "Bambu Lab",
+      "controller": "GCode",
+      "notes": "Enclosed CoreXY with LiDAR, hardened nozzle, AMS.",
+      "bed_width_mm": 256.0,
+      "bed_height_mm": 256.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 256.0,
+        "y": 256.0,
+        "z": 256.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 4,
+          "active_drying": false
+        },
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": true,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "bambu_x1c::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 256.0,
+              "y": 256.0,
+              "z": 256.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 110,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "creality_ender3_v3",
+      "name": "Creality Ender-3 V3",
+      "vendor": "Creality",
+      "controller": "GCode",
+      "notes": "Standard 220×220×250 FDM printer.",
+      "bed_width_mm": 220.0,
+      "bed_height_mm": 220.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 220.0,
+        "y": 220.0,
+        "z": 250.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "creality_ender3_v3::fdm-default",
+          "name": "FDM (single_extruder)",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 220.0,
+              "y": 220.0,
+              "z": 250.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 110,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 24.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "creality_k1c",
+      "name": "Creality K1C",
+      "vendor": "Creality",
+      "controller": "GCode",
+      "notes": "Carbon-fiber-ready enclosed CoreXY.",
+      "bed_width_mm": 220.0,
+      "bed_height_mm": 220.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 220.0,
+        "y": 220.0,
+        "z": 250.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "creality_k1c::fdm-default",
+          "name": "FDM (single_extruder)",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 220.0,
+              "y": 220.0,
+              "z": 250.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "creality_k1_max",
+      "name": "Creality K1 Max",
+      "vendor": "Creality",
+      "controller": "GCode",
+      "notes": "Large enclosed CoreXY printer.",
+      "bed_width_mm": 300.0,
+      "bed_height_mm": 300.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 300.0,
+        "y": 300.0,
+        "z": 300.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": true,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "creality_k1_max::fdm-default",
+          "name": "FDM (single_extruder)",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 300.0,
+              "y": 300.0,
+              "z": 300.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 300,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "creality_k2_plus",
+      "name": "Creality K2 Plus",
+      "vendor": "Creality",
+      "controller": "GCode",
+      "notes": "350³ CoreXY with CFS multi-material and 60 °C active chamber preheat.",
+      "bed_width_mm": 350.0,
+      "bed_height_mm": 350.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 350.0,
+        "y": 350.0,
+        "z": 350.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 4,
+          "active_drying": true
+        },
+        "active_chamber_preheat": {
+          "max_temp_c": 60,
+          "preheat_minutes": 15
+        },
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "creality_k2_plus::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 350.0,
+              "y": 350.0,
+              "z": 350.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 350,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 60,
+            "max_volumetric_flow_mm3_s": 35.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "prusa_mini_plus",
+      "name": "Prusa MINI+",
+      "vendor": "Prusa",
+      "controller": "GCode",
+      "notes": "Compact bowden FDM printer.",
+      "bed_width_mm": 180.0,
+      "bed_height_mm": 180.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 180.0,
+        "y": 180.0,
+        "z": 180.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "prusa_mini_plus::fdm-default",
+          "name": "FDM (single_extruder)",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 180.0,
+              "y": 180.0,
+              "z": 180.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 280,
+            "max_bed_temp_c": 100,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 15.0,
+            "max_print_speed_mm_s": 200.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "prusa_mk4s",
+      "name": "Prusa MK4S",
+      "vendor": "Prusa",
+      "controller": "GCode",
+      "notes": "High-reliability bedslinger with MMU3 support.",
+      "bed_width_mm": 250.0,
+      "bed_height_mm": 210.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 250.0,
+        "y": 210.0,
+        "z": 220.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 5,
+          "active_drying": false
+        },
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "prusa_mk4s::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 250.0,
+              "y": 210.0,
+              "z": 220.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 290,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 24.0,
+            "max_print_speed_mm_s": 300.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "prusa_core_one",
+      "name": "Prusa CORE One",
+      "vendor": "Prusa",
+      "controller": "GCode",
+      "notes": "Enclosed CoreXY with active chamber temperature control and MMU3.",
+      "bed_width_mm": 250.0,
+      "bed_height_mm": 220.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 250.0,
+        "y": 220.0,
+        "z": 270.0
+      },
+      "options": {
+        "multi_material_system": {
+          "slots": 5,
+          "active_drying": false
+        },
+        "active_chamber_preheat": {
+          "max_temp_c": 55,
+          "preheat_minutes": 15
+        },
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "prusa_core_one::fdm-default",
+          "name": "FDM (multi_material_ams)",
+          "main_mode": "fdm",
+          "sub_mode": "multi_material_ams",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 250.0,
+              "y": 220.0,
+              "z": 270.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 290,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 55,
+            "max_volumetric_flow_mm3_s": 24.0,
+            "max_print_speed_mm_s": 400.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "prusa_xl",
+      "name": "Prusa XL (5-Head)",
+      "vendor": "Prusa",
+      "controller": "GCode",
+      "notes": "5-toolhead multi-material CoreXY toolchanger.",
+      "bed_width_mm": 360.0,
+      "bed_height_mm": 360.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 360.0,
+        "y": 360.0,
+        "z": 360.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "prusa_xl::fdm-default",
+          "name": "FDM (toolchanger)",
+          "main_mode": "fdm",
+          "sub_mode": "toolchanger",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 360.0,
+              "y": 360.0,
+              "z": 360.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": false,
+            "max_nozzle_temp_c": 290,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 28.0,
+            "max_print_speed_mm_s": 350.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "qidi_plus4",
+      "name": "Qidi Plus4",
+      "vendor": "Qidi Tech",
+      "controller": "GCode",
+      "notes": "High-temp CoreXY with 65 °C active chamber preheat.",
+      "bed_width_mm": 305.0,
+      "bed_height_mm": 305.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 305.0,
+        "y": 305.0,
+        "z": 280.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": {
+          "max_temp_c": 65,
+          "preheat_minutes": 15
+        },
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "qidi_plus4::fdm-default",
+          "name": "FDM (single_extruder)",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 305.0,
+              "y": 305.0,
+              "z": 280.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 370,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 65,
+            "max_volumetric_flow_mm3_s": 32.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "voron_24_300",
+      "name": "Voron 2.4 R2 (300)",
+      "vendor": "Voron",
+      "controller": "GCode",
+      "notes": "Open-source CoreXY workhorse.",
+      "bed_width_mm": 300.0,
+      "bed_height_mm": 300.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 300.0,
+        "y": 300.0,
+        "z": 300.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": {
+          "max_temp_c": 50,
+          "preheat_minutes": 15
+        },
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": true,
+        "hepa_carbon_filter": true,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "voron_24_300::fdm-default",
+          "name": "FDM (single_extruder)",
+          "main_mode": "fdm",
+          "sub_mode": "single_extruder",
+          "feedstock_forms": [
+            "filament"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 300.0,
+              "y": 300.0,
+              "z": 300.0
+            },
+            "nozzle_diameters_mm": [
+              0.2,
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 320,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 50,
+            "max_volumetric_flow_mm3_s": 30.0,
+            "max_print_speed_mm_s": 500.0,
+            "xy_tolerance_default_mm": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "piocreat_g5_pro",
+      "name": "Piocreat G5 Pro (FGF Pellet)",
+      "vendor": "Piocreat",
+      "controller": "GCode",
+      "notes": "Large-format polymer granulate/pellet (FGF) extruder.",
+      "bed_width_mm": 500.0,
+      "bed_height_mm": 500.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "fdm"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 500.0,
+        "y": 500.0,
+        "z": 500.0
+      },
+      "options": {
+        "multi_material_system": false,
+        "active_chamber_preheat": false,
+        "auto_bed_leveling": true,
+        "input_shaping": true,
+        "lidar_flow_calibration": false,
+        "enclosure": false,
+        "hepa_carbon_filter": false,
+        "filament_runout_sensor": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "piocreat_g5_pro::fdm-default",
+          "name": "FDM (pellet_fgf)",
+          "main_mode": "fdm",
+          "sub_mode": "pellet_fgf",
+          "feedstock_forms": [
+            "granulate"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 500.0,
+              "y": 500.0,
+              "z": 500.0
+            },
+            "nozzle_diameters_mm": [
+              0.8,
+              1.0,
+              1.5,
+              2.0,
+              3.0
+            ],
+            "default_nozzle_mm": 0.8,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 420,
+            "max_bed_temp_c": 130,
+            "max_chamber_temp_c": 0,
+            "max_volumetric_flow_mm3_s": 120.0,
+            "max_print_speed_mm_s": 150.0,
+            "xy_tolerance_default_mm": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "aim3d_exam_255",
+      "name": "AIM3D ExAM 255 (MIM Granulate)",
+      "vendor": "AIM3D",
+      "controller": "GCode",
+      "notes": "Bound-metal and polymer granulate (MIM pellet) extruder requiring debinding & sintering for metals.",
+      "bed_width_mm": 255.0,
+      "bed_height_mm": 255.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "metal",
+        "fdm"
+      ],
+      "is_combi": true,
+      "build_volume_mm": {
+        "x": 255.0,
+        "y": 255.0,
+        "z": 255.0
+      },
+      "options": {
+        "enclosure": true,
+        "active_chamber_preheat": {
+          "max_temp_c": 60,
+          "preheat_minutes": 20
+        }
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "aim3d_exam_255::cem-extruder",
+          "name": "CEM Pellet Extruder (Metal/Polymer)",
+          "main_mode": "metal",
+          "sub_mode": "bound_metal_fgf",
+          "feedstock_forms": [
+            "metal_pellet",
+            "granulate"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 255.0,
+              "y": 255.0,
+              "z": 255.0
+            },
+            "nozzle_diameters_mm": [
+              0.4,
+              0.6,
+              0.8
+            ],
+            "default_nozzle_mm": 0.4,
+            "hardened_nozzle": true,
+            "max_nozzle_temp_c": 350,
+            "max_bed_temp_c": 120,
+            "max_chamber_temp_c": 60,
+            "debinding_required": true,
+            "sintering_required": true,
+            "xy_tolerance_default_mm": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "formlabs_fuse_1_plus",
+      "name": "Formlabs Fuse 1+ 30W (SLS Powder)",
+      "vendor": "Formlabs",
+      "controller": "Proprietary",
+      "notes": "Selective Laser Sintering (polymer powder / toner bed) with 185 °C active powder-bed preheat.",
+      "bed_width_mm": 165.0,
+      "bed_height_mm": 165.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "sls"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 165.0,
+        "y": 165.0,
+        "z": 300.0
+      },
+      "options": {
+        "enclosure": true,
+        "active_chamber_preheat": {
+          "max_temp_c": 185,
+          "preheat_minutes": 45
+        },
+        "inert_gas": "nitrogen"
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "formlabs_fuse_1_plus::sls-30w",
+          "name": "30 W Fiber SLS Powder Bed",
+          "main_mode": "sls",
+          "sub_mode": "powder_polymer",
+          "feedstock_forms": [
+            "powder"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 165.0,
+              "y": 165.0,
+              "z": 300.0
+            },
+            "power_watts": 30.0,
+            "wavelength_nm": 1064.0,
+            "layer_height_mm": 0.11,
+            "powder_bed_preheat_c": 185,
+            "xy_tolerance_default_mm": 0.3
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "elegoo_saturn_4_ultra",
+      "name": "Elegoo Saturn 4 Ultra (MSLA)",
+      "vendor": "Elegoo",
+      "controller": "Proprietary",
+      "notes": "12K Mono LCD 405 nm resin printer.",
+      "bed_width_mm": 218.88,
+      "bed_height_mm": 122.88,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "msla"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 218.88,
+        "y": 122.88,
+        "z": 220.0
+      },
+      "options": {
+        "enclosure": true,
+        "auto_bed_leveling": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "elegoo_saturn_4_ultra::msla-405",
+          "name": "12K Mono LCD 405 nm",
+          "main_mode": "msla",
+          "sub_mode": "mono_lcd",
+          "feedstock_forms": [
+            "resin"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 218.88,
+              "y": 122.88,
+              "z": 220.0
+            },
+            "wavelength_nm": 405.0,
+            "layer_height_mm": 0.05,
+            "xy_tolerance_default_mm": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "eos_m290",
+      "name": "EOS M 290 (Metal LPBF/SLM)",
+      "vendor": "EOS",
+      "controller": "Proprietary",
+      "notes": "Industrial metal powder bed fusion (400 W Yb-Fiber, argon/nitrogen inert gas).",
+      "bed_width_mm": 250.0,
+      "bed_height_mm": 250.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "metal"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 250.0,
+        "y": 250.0,
+        "z": 325.0
+      },
+      "options": {
+        "enclosure": true,
+        "inert_gas": "argon_or_nitrogen"
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "eos_m290::lpbf-400w",
+          "name": "400 W Yb-Fiber Metal Powder Bed",
+          "main_mode": "metal",
+          "sub_mode": "slm_lpbf",
+          "feedstock_forms": [
+            "metal_powder"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 250.0,
+              "y": 250.0,
+              "z": 325.0
+            },
+            "power_watts": 400.0,
+            "wavelength_nm": 1070.0,
+            "inert_gas": "argon_or_nitrogen",
+            "layer_height_mm": 0.04,
+            "xy_tolerance_default_mm": 0.15
+          }
+        }
+      ]
+    },
+    {
+      "identifier": "desktop_metal_shop",
+      "name": "Desktop Metal Shop System (Binder Jet)",
+      "vendor": "Desktop Metal",
+      "controller": "Proprietary",
+      "notes": "Metal powder binder jetting requiring debinding and sintering.",
+      "bed_width_mm": 350.0,
+      "bed_height_mm": 222.0,
+      "sources": [
+        "unpaved"
+      ],
+      "main_modes": [
+        "metal"
+      ],
+      "is_combi": false,
+      "build_volume_mm": {
+        "x": 350.0,
+        "y": 222.0,
+        "z": 200.0
+      },
+      "options": {
+        "enclosure": true,
+        "debinding_required": true,
+        "sintering_required": true
+      },
+      "modules": [],
+      "toolheads": [
+        {
+          "module_id": "desktop_metal_shop::bj-metal",
+          "name": "Metal Powder Binder Jet",
+          "main_mode": "metal",
+          "sub_mode": "binder_jet",
+          "feedstock_forms": [
+            "metal_powder"
+          ],
+          "is_default": true,
+          "specification": {
+            "build_volume_mm": {
+              "x": 350.0,
+              "y": 222.0,
+              "z": 200.0
+            },
+            "layer_height_mm": 0.05,
+            "debinding_required": true,
+            "sintering_required": true,
+            "xy_tolerance_default_mm": 0.25
+          }
         }
       ]
     }
