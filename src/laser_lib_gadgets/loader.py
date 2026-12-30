@@ -12,32 +12,39 @@ SCHEMA = "r4it.laser_lib_gadgets.v2"
 PRINTER_MAIN_MODES = ("fdm", "msla", "sla", "sls", "metal")
 
 
+_ENV_VARS = ("R4IT_HWORBIT_DEVICES", "R4IT_LASER_LIB_GADGETS")
+_REPO_DIRS = ("r4it_hworbit_devices", "r4it_laser_lib_gadgets")
+
+
 def catalog_path() -> Path:
     """Return the gadgets JSON path from env, freeze bundle, or this repository."""
 
-    env = os.environ.get("R4IT_LASER_LIB_GADGETS", "").strip()
-    if env:
-        path = Path(env)
-        if path.is_file():
-            return path
-        nested = path / "data" / "gadgets.json"
-        if nested.is_file():
-            return nested
+    for var in _ENV_VARS:
+        env = os.environ.get(var, "").strip()
+        if env:
+            path = Path(env)
+            if path.is_file():
+                return path
+            nested = path / "data" / "gadgets.json"
+            if nested.is_file():
+                return nested
     meipass = getattr(sys, "_MEIPASS", None)
     if meipass:
-        frozen = Path(meipass) / "r4it_laser_lib_gadgets" / "data" / "gadgets.json"
-        if frozen.is_file():
-            return frozen
+        for repo_dir in _REPO_DIRS:
+            frozen = Path(meipass) / repo_dir / "data" / "gadgets.json"
+            if frozen.is_file():
+                return frozen
     here = Path(__file__).resolve()
     library_root = here.parents[2]
     candidate = library_root / "data" / "gadgets.json"
     if candidate.is_file():
         return candidate
     for parent in here.parents:
-        nested = parent / "r4it_laser_lib_gadgets" / "data" / "gadgets.json"
-        if nested.is_file():
-            return nested
-    raise FileNotFoundError("r4it_laser_lib_gadgets data/gadgets.json")
+        for repo_dir in _REPO_DIRS:
+            nested = parent / repo_dir / "data" / "gadgets.json"
+            if nested.is_file():
+                return nested
+    raise FileNotFoundError("r4it_hworbit_devices data/gadgets.json")
 
 
 def load_catalog() -> dict[str, Any]:
